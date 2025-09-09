@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+    // Une fonction qui additionne deux entiers et retourne le resultat :
+int produit(int x , int y){
+    int p;
+    p = x * y;
+
+    return p;
+}
+int main()
+{
+    int A, B;
+    printf("Un programme qui additionne deux entiers et retourne le resultat en utilisant les fonctions :\n");
+    printf("veuillez saisir la valeur de A :\n");
+    scanf("%d", &A);
+    printf("veuillez saisir la valeur de B :\n");
+    scanf("%d", &B);
+    printf("la produit de %d * %d = %d", A,B, produit(A,B));
+    return 0;
+}

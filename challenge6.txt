@@ -1,0 +1,41 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+// Une fonction qui calcule le n-ième terme de la suite de Fibonacci
+int fibonnaci(int n){
+    if(n < 0) return -1;
+    if(n == 0) return 0;
+    if(n == 1) return 1;
+    return fibonnaci(n-1) + fibonnaci(n-2);
+
+    /* Itérative :
+    long long fibonacci(int n) {
+    if (n < 0) return -1;  // Erreur si nombre négatif
+    if (n == 0) return 0;  // F(0) = 0
+    if (n == 1) return 1;  // F(1) = 1
+
+
+    long long precedent = 0;  // F(n-2)
+    long long actuel = 1;     // F(n-1)
+    long long suivant;        // F(n)
+
+    // On calcule à partir du (n=2)
+    for (int i = 2; i <= n; i++) {
+        suivant = precedent + actuel;  // F(n) = F(n-1) + F(n-2)
+        precedent = actuel;
+        actuel = suivant;
+    }
+
+    return actuel;
+}
+    */
+}
+int main()
+{
+    int n;
+    printf("Un programme qui calcule le n-ième terme de la suite de Fibonacci :\n");
+    printf("veuillez saisir un nombre entier :\n");
+    scanf("%d", &n);
+    printf("la suite de fibonacci : %d", fibonnaci(n));
+    return 0;
+}

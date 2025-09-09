@@ -1,0 +1,25 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+// Une fonction qui détermine le plus petit de deux entiers :
+    int min(int x, int y){
+    int minimum;
+    if(x<y)
+        minimum = x;
+    else
+        minimum = y;
+
+    return minimum;
+}
+
+int main()
+{
+    int A , B;
+    printf("Un programme qui détermine le plus grand de deux entiers:\n");
+    printf("veuillez saisir la valeur de A :\n");
+    scanf("%d", &A);
+    printf("veuillz saisir la valeur de B :\n");
+    scanf("%d", &B);
+    printf("le minimum entre %d et %d est %d", A,B, min(A,B));
+    return 0;
+}

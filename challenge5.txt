@@ -1,0 +1,31 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+/*
+// Une fonction qui calcule la factorielle d'un nombre entier positif:
+long long factorielle(int n) {
+    if (n < 0) return -1; //
+
+    long long resultat = 1;
+
+    for (int i = 1; i <= n; i++) {
+        resultat *= i;
+    }
+
+    return resultat;
+}
+*/
+long long factorielle(int n) {
+    if (n < 0) return -1; // Gestion d'erreur
+    if (n == 0 || n == 1) return 1; // Cas de base
+    return n * factorielle(n - 1); // Appel récursif
+}
+int main()
+{
+    int n;
+    printf("Un programme qui calcule la factorielle d'un nombre entier positif\n");
+    printf("veuillez saisir un nombre entier:\n");
+    scanf("%d", &n);
+    printf("le factorielle de %d est : %d", n, factorielle(n));
+    return 0;
+}
